@@ -1,14 +1,14 @@
 <nav class="navbar">
-    <div class=""navbar-container">
-        <a routerLink ="" class="navbar-logo">My App</a>
+    <div class="navbar-container">
+        <a routerLink="" class="navbar-logo">My App</a>
 
-        <button class=""navbar-toggle" (click)="togglemenu()" arial-label="Toggle navigation">
-        <span class="bar" [class.open]=""isMenuOpen"></span>
-        <span class="bar" [class.open]=""isMenuOpen"></span>
-        <span class="bar" [class.open]=""isMenuOpen"></span>
+        <button class="navbar-toggle" (click)="togglemenu()" aria-label="Toggle navigation">
+        <span class="bar" [class.open]="isMenuOpen"></span>
+        <span class="bar" [class.open]="isMenuOpen"></span>
+        <span class="bar" [class.open]="isMenuOpen"></span>
         </button>
    
-    <ul class=""navbar-menu" [class.activate]=""isMenuOpen">
+    <ul class="navbar-menu" [class.activate]="isMenuOpen">
         <li>
             <a routerLink="" routerLinkActive="active-link" (click)="isMenuOpen = false">Home</a>
         </li>
@@ -19,5 +19,5 @@
             <a routerLink="services" routerLinkActive="active-link" (click)="isMenuOpen = false">Services</a>
         </li>
     </ul>
-    </div>
+ </div>
     </nav>
